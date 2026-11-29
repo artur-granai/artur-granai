@@ -35,14 +35,18 @@ agir.
 
 ## 🗺️ A trajetória
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
-    <img src="assets/timeline-light.svg" alt="A trajetória: o site comercial em 2024, o HelloJob em janeiro de 2025, o Storral em julho de 2025, o Cortex em janeiro de 2026, a Verda em fevereiro de 2026, o Spoyler em agosto de 2026 e o Iuras em novembro de 2026; a seguir, a primeira versão estável do Iuras." width="860">
-  </picture>
-</p>
+|    | Quando | Projeto | O que foi |
+| :-: | :--- | :--- | :--- |
+| ⚪ | 2024 | **Site comercial** | laboratório de web e marketing digital: 7,31% de cliques no Google Ads |
+| 🔴 | jan. 2025 | **HelloJob** | o nome interno do Spoyler: clientes e prestadores, em React e Node.js |
+| 🟠 | jul. 2025 | **Storral** | soberania digital e Bitcoin: da pesquisa à carteira física em STM32 |
+| 🟣 | jan. 2026 | **Cortex** | agentes de IA com personalidade, cargo e memória, em todos os projetos |
+| 🟢 | fev. 2026 | **Verda** | do cultivo ao paciente: automação, marketplace e mais de 400 commits |
+| 🔴 | ago. 2026 | **Spoyler** | a volta do HelloJob para ir ao mercado, com a gestão do serviço |
+| 🔵 | nov. 2026 | **Iuras** | publicações, prazos e a gestão do escritório: 710 commits em 18 dias |
+| ⏳ | a seguir | **Iuras** | a primeira versão estável, a produção e o primeiro escritório |
 
-|                | 🛡️ Storral | 🧠 Cortex | 🌿 Verda | ⚡ Spoyler | ⚖️ Iuras |
+|                | 🐍 Storral | 🧠 Cortex | 🌿 Verda | ⚡ Spoyler | ⚖️ Iuras |
 | :------------- | :--------: | :-------: | :------: | :--------: | :------: |
 | **Situação**   | ❄️ congelado | ⚙️ em uso | ❄️ congelado | ❄️ congelado | 🟢 em desenvolvimento |
 | **ODS da ONU** | 8 e 10 | 9 | 3 | 8 | 16 |
@@ -94,7 +98,7 @@ pagamentos do serviço, o financeiro do escritório.
 Hoje, o **Iuras** está em desenvolvimento e o **Cortex**, em uso. Os outros
 estão congelados, sem previsão de retomada.
 
-### 🛡️ Storral: soberania digital e Bitcoin
+### 🐍 Storral: soberania digital e Bitcoin
 [Ver o repositório](https://github.com/artur-granai/storral) · 🎯 ODS 8 e 10 · trabalho decente e redução das desigualdades
 
 **Como surgiu:** da pergunta "como alguém guarda o próprio dinheiro digital sem
@@ -103,7 +107,7 @@ segurança financeira baseado em Bitcoin, pensado para ser robusto, auditável e
 centrado em quem usa. Tudo o que envolve **Bitcoin e autocustódia** fica aqui.
 
 **Como é organizado:** em quatro divisões independentes que trabalham juntas:
-- 🛠️ **Engineering:** hardware seguro, firmware e sistemas embarcados  
+- 🛡️ **Engineering:** hardware seguro, firmware e sistemas embarcados  
 - 🧪 **Labs:** aplicações, experiência de uso, experimentos e protótipos  
 - 🪐 **Orbit:** infraestrutura, redes, soberania e serviços de base  
 - 🩺 **Care:** suporte, educação, documentação e experiência do usuário  
@@ -250,12 +254,9 @@ lugar.
 
 **⚙️ Do diário oficial ao prazo**
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/iuras-flow-dark.svg">
-    <img src="assets/iuras-flow-light.svg" alt="Do diário oficial ao prazo: os 93 tribunais publicam cerca de 1,3 milhão de comunicações por dia; a captura lê o caderno do dia de cada tribunal; o filtro guarda só o que cita as OABs de cada escritório; uma pessoa faz a triagem; nascem o processo, o prazo e a agenda, em dias úteis." width="860">
-  </picture>
-</p>
+| 1 · 📰 Os tribunais ➜ | 2 · 📥 A captura ➜ | 3 · 🎯 O filtro ➜ | 4 · 👤 A triagem ➜ | 5 · ⏱️ O prazo |
+| :-: | :-: | :-: | :-: | :-: |
+| o diário oficial de 93 tribunais, cerca de 1,3 milhão de comunicações por dia | lê o caderno do dia de cada tribunal | guarda só o que cita as OABs de cada escritório | uma pessoa confirma o que é do escritório | nascem o processo, o prazo e a agenda, em dias úteis |
 
 **🗂️ O escritório no mesmo lugar**
 
@@ -301,37 +302,28 @@ Sobre o núcleo herdado da Verda, cada peça é um serviço com uma função só
 
 **🛣️ As fases**
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/iuras-phases-dark.svg">
-    <img src="assets/iuras-phases-light.svg" alt="As fases do Iuras: a base, a captura, o escritório, a operação, a contratação e a prontidão estão feitas; a primeira versão estável está em andamento; a produção, a cobrança automática e o marketplace vêm a seguir." width="860">
-  </picture>
-</p>
+🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜ **6 de 10 fases feitas** · 1 em andamento · 3 a seguir
 
-<details>
-<summary>O que entra em cada fase</summary>
-
-1. ✅ **A base:** o núcleo herdado da Verda: a identidade, o isolamento de cada escritório e a auditoria.  
-2. ✅ **A captura:** o diário nacional lido todo dia, a triagem, a entrega por setor e os prazos em dias úteis.  
-3. ✅ **O escritório:** pessoas e atendimentos, casos e processos, a agenda, o financeiro e o contrato assinado por link.  
-4. ✅ **A operação:** o painel da equipe e a aplicação de suporte.  
-5. ✅ **A contratação:** o escritório contrata sozinho, pelo site, com os termos de uso e a política de privacidade.  
-6. ✅ **A prontidão:** a conta única, a bateria de testes, a carga, o ensaio da produção, as sessões e o app autenticador.  
-7. 🔄 **A primeira versão estável:** tudo o que foi feito, fechado e conferido numa versão só, pronta para ir ao ar.  
-8. ⏳ **A produção:** o primeiro escritório usando o Iuras de verdade.  
-9. ⏳ **A cobrança automática:** o boleto, o Pix e o lembrete por e-mail e WhatsApp na data marcada.  
-10. ⏳ **O marketplace:** as campanhas dos escritórios, pagas por clique ou por acesso.  
-
-</details>
+| | Fase | O que entra |
+| :-: | :--- | :--- |
+| ✅ | **1 · A base** | o núcleo herdado da Verda: a identidade, o isolamento de cada escritório e a auditoria |
+| ✅ | **2 · A captura** | o diário nacional lido todo dia, a triagem, a entrega por setor e os prazos em dias úteis |
+| ✅ | **3 · O escritório** | pessoas e atendimentos, casos e processos, a agenda, o financeiro e o contrato assinado por link |
+| ✅ | **4 · A operação** | o painel da equipe e a aplicação de suporte |
+| ✅ | **5 · A contratação** | o escritório contrata sozinho, pelo site, com os termos de uso e a política de privacidade |
+| ✅ | **6 · A prontidão** | a conta única, a bateria de testes, a carga, o ensaio da produção, as sessões e o app autenticador |
+| 🔄 | **7 · A primeira versão estável** | tudo o que foi feito, fechado e conferido numa versão só, pronta para ir ao ar |
+| ⏳ | **8 · A produção** | o primeiro escritório usando o Iuras de verdade |
+| ⏳ | **9 · A cobrança automática** | o boleto, o Pix e o lembrete por e-mail e WhatsApp na data marcada |
+| ⏳ | **10 · O marketplace** | as campanhas dos escritórios, pagas por clique ou por acesso |
 
 **📈 Em números**
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/iuras-numbers-dark.svg">
-    <img src="assets/iuras-numbers-light.svg" alt="O Iuras em números: 710 commits em 18 dias, 995 testes automatizados em Go, 331 telas em três aplicações, 144 mil linhas de Go sem os testes, 168 mil linhas de TypeScript, 580 rotas de API em OpenAPI, 188 tabelas no PostgreSQL, 93 tribunais lidos todo dia e 1,3 milhão de comunicações por dia." width="860">
-  </picture>
-</p>
+| 🧑‍💻 O código | 🏗️ O sistema | ⚡ O ritmo e o alcance |
+| :-: | :-: | :-: |
+| **144 mil** linhas de Go | **580** rotas de API em OpenAPI | **710** commits em 18 dias |
+| **168 mil** linhas de TypeScript | **188** tabelas no PostgreSQL | **93** tribunais lidos todo dia |
+| **995** testes automatizados em Go | **331** telas em três aplicações | **1,3 milhão** de comunicações por dia |
 
 **💰 O modelo de negócio:**
 - **A mensalidade do escritório:** contratada sozinha, pelo site.  
@@ -351,15 +343,6 @@ Sobre o núcleo herdado da Verda, cada peça é um serviço com uma função só
   contra uma média de mercado de 2 a 3%).  
 - **[Estudos de Ciência da Computação](https://github.com/artur-granai/computer-science):**
   algoritmos e fundamentos de sistemas.  
-
----
-
-## 📊 Atividade
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=artur-granai&show_icons=true&count_private=true&theme=radical" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=artur-granai&theme=radical" height="165"/>
-</p>
 
 ---
 

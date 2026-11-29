@@ -42,7 +42,7 @@ agir.
   </picture>
 </p>
 
-|                | 🐍 Storral | 🧠 Cortex | 🌿 Verda | ⚡ Spoyler | ⚖️ Iuras |
+|                | 🛡️ Storral | 🧠 Cortex | 🌿 Verda | ⚡ Spoyler | ⚖️ Iuras |
 | :------------- | :--------: | :-------: | :------: | :--------: | :------: |
 | **Situação**   | ❄️ congelado | ⚙️ em uso | ❄️ congelado | ❄️ congelado | 🟢 em desenvolvimento |
 | **ODS da ONU** | 8 e 10 | 9 | 3 | 8 | 16 |

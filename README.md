@@ -94,7 +94,7 @@ pagamentos do serviço, o financeiro do escritório.
 Hoje, o **Iuras** está em desenvolvimento e o **Cortex**, em uso. Os outros
 estão congelados, sem previsão de retomada.
 
-### 🐍 Storral: soberania digital e Bitcoin
+### 🛡️ Storral: soberania digital e Bitcoin
 [Ver o repositório](https://github.com/artur-granai/storral) · 🎯 ODS 8 e 10 · trabalho decente e redução das desigualdades
 
 **Como surgiu:** da pergunta "como alguém guarda o próprio dinheiro digital sem
@@ -103,7 +103,7 @@ segurança financeira baseado em Bitcoin, pensado para ser robusto, auditável e
 centrado em quem usa. Tudo o que envolve **Bitcoin e autocustódia** fica aqui.
 
 **Como é organizado:** em quatro divisões independentes que trabalham juntas:
-- 🛡️ **Engineering:** hardware seguro, firmware e sistemas embarcados  
+- 🛠️ **Engineering:** hardware seguro, firmware e sistemas embarcados  
 - 🧪 **Labs:** aplicações, experiência de uso, experimentos e protótipos  
 - 🪐 **Orbit:** infraestrutura, redes, soberania e serviços de base  
 - 🩺 **Care:** suporte, educação, documentação e experiência do usuário  
